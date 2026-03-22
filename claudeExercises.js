@@ -1,13 +1,13 @@
 // ============================================================
-// LEICHT (Day 1–10)
+// LEICHT (Aufgabe  1–10)
 // ============================================================
 
-// #region Day1: Variablen & Ausgabe – Gib deinen Namen und dein Alter in der Konsole aus
+// #region Aufgabe 1: Variablen & Ausgabe – Gib deinen Namen und dein Alter in der Konsole aus
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day1: Lösung
+// #region Aufgabe 1: Lösung
 const name = "Anna";
 const alter = 25;
 console.log("Name:", name);
@@ -15,12 +15,12 @@ console.log("Alter:", alter);
 // #endregion
 
 
-// #region Day2: Datentypen – Erstelle je eine Variable vom Typ String, Number, Boolean und undefined. Gib deren typeof aus
+// #region Aufgabe 2: Datentypen – Erstelle je eine Variable vom Typ String, Number, Boolean und undefined. Gib deren typeof aus
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day2: Lösung
+// #region Aufgabe 2: Lösung
 const text = "Hallo";
 const zahl = 42;
 const wahrheit = true;
@@ -33,12 +33,12 @@ console.log(typeof nichts);  // "undefined"
 // #endregion
 
 
-// #region Day3: Arithmetik – Schreibe einen Taschenrechner der zwei Zahlen addiert, subtrahiert, multipliziert und dividiert
+// #region Aufgabe 3: Arithmetik – Schreibe einen Taschenrechner der zwei Zahlen addiert, subtrahiert, multipliziert und dividiert
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day3: Lösung
+// #region Aufgabe 3: Lösung
 const a = 10;
 const b = 3;
 
@@ -50,12 +50,12 @@ console.log("Modulo:", a % b);         // 1
 // #endregion
 
 
-// #region Day4: String-Methoden – Nimm den String "  Hallo Welt!  " und gib ihn ohne Leerzeichen, in Großbuchstaben und die Länge aus
+// #region Aufgabe 4: String-Methoden – Nimm den String "  Hallo Welt!  " und gib ihn ohne Leerzeichen, in Großbuchstaben und die Länge aus
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day4: Lösung
+// #region Aufgabe 4: Lösung
 const rohText = "  Hallo Welt!  ";
 const bereinigt = rohText.trim();
 
@@ -65,12 +65,12 @@ console.log(bereinigt.length);       // 11
 // #endregion
 
 
-// #region Day5: If/Else – Schreibe eine Funktion, die prüft ob eine Zahl positiv, negativ oder null ist
+// #region Aufgabe 5: If/Else – Schreibe eine Funktion, die prüft ob eine Zahl positiv, negativ oder null ist
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day5: Lösung
+// #region Aufgabe 5: Lösung
 function vorzeichenPrüfen(zahl) {
     if (zahl > 0) {
         return "positiv";
@@ -87,12 +87,12 @@ console.log(vorzeichenPrüfen(0));   // "null"
 // #endregion
 
 
-// #region Day6: Arrays – Erstelle ein Array mit 5 Früchten. Füge eine hinzu, entferne die erste und gib die Länge aus
+// #region Aufgabe 6: Arrays – Erstelle ein Array mit 5 Früchten. Füge eine hinzu, entferne die erste und gib die Länge aus
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day6: Lösung
+// #region Aufgabe 6: Lösung
 const früchte = ["Apfel", "Banane", "Kirsche", "Mango", "Orange"];
 früchte.push("Traube");       // hinzufügen
 früchte.shift();              // erste entfernen (Apfel)
@@ -102,12 +102,12 @@ console.log(früchte.length); // 5
 // #endregion
 
 
-// #region Day7: Schleifen – Gib alle geraden Zahlen von 1 bis 20 mit einer for-Schleife aus
+// #region Aufgabe 7: Schleifen – Gib alle geraden Zahlen von 1 bis 20 mit einer for-Schleife aus
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day7: Lösung
+// #region Aufgabe 7: Lösung
 for (let i = 1; i <= 20; i++) {
     if (i % 2 === 0) {
         console.log(i);
@@ -117,12 +117,12 @@ for (let i = 1; i <= 20; i++) {
 // #endregion
 
 
-// #region Day8: Objekte – Erstelle ein Objekt "person" mit Name, Alter und Stadt. Gib alle Eigenschaften mit einer for...in-Schleife aus
+// #region Aufgabe 8: Objekte – Erstelle ein Objekt "person" mit Name, Alter und Stadt. Gib alle Eigenschaften mit einer for...in-Schleife aus
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day8: Lösung
+// #region Aufgabe 8: Lösung
 const person = {
     name: "Max",
     alter: 30,
@@ -138,12 +138,12 @@ for (const eigenschaft in person) {
 // #endregion
 
 
-// #region Day9: Funktionen – Schreibe eine Funktion, die prüft ob eine Zahl durch 3, durch 5 oder durch beide teilbar ist (FizzBuzz für eine Zahl)
+// #region Aufgabe 9: Funktionen – Schreibe eine Funktion, die prüft ob eine Zahl durch 3, durch 5 oder durch beide teilbar ist (FizzBuzz für eine Zahl)
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day9: Lösung
+// #region Aufgabe 9: Lösung
 function fizzBuzz(zahl) {
     if (zahl % 15 === 0) return "FizzBuzz";
     if (zahl % 3 === 0) return "Fizz";
@@ -158,12 +158,12 @@ console.log(fizzBuzz(7));   // 7
 // #endregion
 
 
-// #region Day10: Template Literals – Erstelle eine Funktion, die einen Steckbrief als formatierten String zurückgibt (Name, Alter, Beruf)
+// #region Aufgabe 10: Template Literals – Erstelle eine Funktion, die einen Steckbrief als formatierten String zurückgibt (Name, Alter, Beruf)
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day10: Lösung
+// #region Aufgabe 10: Lösung
 function steckbrief(name, alter, beruf) {
     return `
 🧑 Steckbrief
@@ -179,15 +179,15 @@ console.log(steckbrief("Lisa", 28, "Entwicklerin"));
 
 
 // ============================================================
-// 🟡 MITTEL (Day 11–20)
+// 🟡 MITTEL (Aufgabe  11–20)
 // ============================================================
 
-// #region Day11: Array-Methoden – Filtere aus einem Zahlen-Array alle Zahlen größer als 10 heraus und verdopple sie mit map()
+// #region Aufgabe 11: Array-Methoden – Filtere aus einem Zahlen-Array alle Zahlen größer als 10 heraus und verdopple sie mit map()
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day11: Lösung
+// #region Aufgabe 11: Lösung
 const zahlen = [3, 7, 11, 15, 2, 20, 8, 13];
 
 const ergebnis = zahlen
@@ -198,12 +198,12 @@ console.log(ergebnis); // [22, 30, 40, 26]
 // #endregion
 
 
-// #region Day12: reduce() – Berechne die Summe und das Produkt aller Zahlen in einem Array mit reduce()
+// #region Aufgabe 12: reduce() – Berechne die Summe und das Produkt aller Zahlen in einem Array mit reduce()
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day12: Lösung
+// #region Aufgabe 12: Lösung
 const nums = [1, 2, 3, 4, 5];
 
 const summe = nums.reduce((acc, cur) => acc + cur, 0);
@@ -214,12 +214,12 @@ console.log("Produkt:", produkt); // 120
 // #endregion
 
 
-// #region Day13: Destructuring – Destrukturiere ein Objekt und ein Array und gib die Werte aus
+// #region Aufgabe 13: Destructuring – Destrukturiere ein Objekt und ein Array und gib die Werte aus
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day13: Lösung
+// #region Aufgabe 13: Lösung
 // Objekt-Destructuring
 const { name: vorname, alter: age, stadt = "Unbekannt" } = { name: "Tom", alter: 22 };
 console.log(vorname, age, stadt); // Tom 22 Unbekannt
@@ -230,12 +230,12 @@ console.log(erst, zweit, rest); // 10 20 [30, 40, 50]
 // #endregion
 
 
-// #region Day14: Spread & Rest – Merge zwei Arrays und zwei Objekte mit dem Spread-Operator
+// #region Aufgabe 14: Spread & Rest – Merge zwei Arrays und zwei Objekte mit dem Spread-Operator
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day14: Lösung
+// #region Aufgabe 14: Lösung
 const arr1 = [1, 2, 3];
 const arr2 = [4, 5, 6];
 const merged = [...arr1, ...arr2];
@@ -248,12 +248,12 @@ console.log(mergedObj); // { a: 1, b: 99, c: 3 }
 // #endregion
 
 
-// #region Day15: Arrow Functions & Closures – Erstelle eine Funktion makeCounter(), die einen Zähler zurückgibt der bei jedem Aufruf hochzählt
+// #region Aufgabe 15: Arrow Functions & Closures – Erstelle eine Funktion makeCounter(), die einen Zähler zurückgibt der bei jedem Aufruf hochzählt
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day15: Lösung
+// #region Aufgabe 15: Lösung
 function makeCounter(start = 0) {
     let count = start;
     return () => {
@@ -272,12 +272,12 @@ console.log(counter2()); // 11
 // #endregion
 
 
-// #region Day16: Callbacks – Schreibe eine eigene forEach-Funktion, die ein Array und eine Callback-Funktion entgegennimmt
+// #region Aufgabe 16: Callbacks – Schreibe eine eigene forEach-Funktion, die ein Array und eine Callback-Funktion entgegennimmt
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day16: Lösung
+// #region Aufgabe 16: Lösung
 function meineForEach(arr, callback) {
     for (let i = 0; i < arr.length; i++) {
         callback(arr[i], i, arr);
@@ -293,12 +293,12 @@ meineForEach(["a", "b", "c"], (element, index) => {
 // #endregion
 
 
-// #region Day17: Promises – Erstelle eine Funktion, die nach 1 Sekunde entweder einen Wert auflöst oder einen Fehler wirft (simuliere Münzwurf)
+// #region Aufgabe 17: Promises – Erstelle eine Funktion, die nach 1 Sekunde entweder einen Wert auflöst oder einen Fehler wirft (simuliere Münzwurf)
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day17: Lösung
+// #region Aufgabe 17: Lösung
 function münzwurf() {
     return new Promise((resolve, reject) => {
         setTimeout(() => {
@@ -318,12 +318,12 @@ münzwurf()
 // #endregion
 
 
-// #region Day18: Async/Await – Hole Nutzerdaten von einer API (https://jsonplaceholder.typicode.com/users/1) mit fetch und async/await
+// #region Aufgabe 18: Async/Await – Hole Nutzerdaten von einer API (https://jsonplaceholder.typicode.com/users/1) mit fetch und async/await
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day18: Lösung
+// #region Aufgabe 18: Lösung
 async function nutzerHolen(id) {
     try {
         const response = await fetch(`https://jsonplaceholder.typicode.com/users/${id}`);
@@ -340,12 +340,12 @@ nutzerHolen(1);
 // #endregion
 
 
-// #region Day19: Klassen – Erstelle eine Klasse "Tier" mit Name und Geräusch. Erstelle eine Unterklasse "Hund" mit einer apportieren()-Methode
+// #region Aufgabe 19: Klassen – Erstelle eine Klasse "Tier" mit Name und Geräusch. Erstelle eine Unterklasse "Hund" mit einer apportieren()-Methode
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day19: Lösung
+// #region Aufgabe 19: Lösung
 class Tier {
     constructor(name, geräusch) {
         this.name = name;
@@ -375,12 +375,12 @@ console.log(bello.apportieren("Ball")); // Bello hat Ball apportiert! 🎾
 // #endregion
 
 
-// #region Day20: Fehlerbehandlung – Schreibe eine Funktion, die JSON parst und bei ungültigem JSON einen eigenen Fehler mit try/catch wirft
+// #region Aufgabe 20: Fehlerbehandlung – Schreibe eine Funktion, die JSON parst und bei ungültigem JSON einen eigenen Fehler mit try/catch wirft
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day20: Lösung
+// #region Aufgabe 20: Lösung
 class JSONFehler extends Error {
     constructor(eingabe) {
         super(`Ungültiges JSON: "${eingabe}"`);
@@ -406,15 +406,15 @@ try {
 
 
 // ============================================================
-// 🔴 SCHWER (Day 21–30)
+// 🔴 SCHWER (Aufgabe  21–30)
 // ============================================================
 
-// #region Day21: Rekursion – Implementiere eine rekursive Funktion zur Berechnung der Fibonacci-Folge mit Memoization
+// #region Aufgabe 21: Rekursion – Implementiere eine rekursive Funktion zur Berechnung der Fibonacci-Folge mit Memoization
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day21: Lösung
+// #region Aufgabe 21: Lösung
 function fibonacci(n, memo = {}) {
     if (n in memo) return memo[n];
     if (n <= 1) return n;
@@ -430,12 +430,12 @@ console.log(fibonacci(40)); // 102334155 (sehr schnell durch Memoization)
 // #endregion
 
 
-// #region Day22: Generatoren – Erstelle einen Generator, der unendlich viele Primzahlen generiert. Hole die ersten 10 heraus
+// #region Aufgabe 22: Generatoren – Erstelle einen Generator, der unendlich viele Primzahlen generiert. Hole die ersten 10 heraus
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day22: Lösung
+// #region Aufgabe 22: Lösung
 function istPrimzahl(n) {
     if (n < 2) return false;
     for (let i = 2; i <= Math.sqrt(n); i++) {
@@ -458,12 +458,12 @@ console.log(erstePrimzahlen); // [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
 // #endregion
 
 
-// #region Day23: Symbol & Iterator – Erstelle ein eigenes iterierbares Objekt (Bereich von Zahlen), das mit for...of verwendbar ist
+// #region Aufgabe 23: Symbol & Iterator – Erstelle ein eigenes iterierbares Objekt (Bereich von Zahlen), das mit for...of verwendbar ist
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day23: Lösung
+// #region Aufgabe 23: Lösung
 function bereich(start, ende, schritt = 1) {
     return {
         [Symbol.iterator]() {
@@ -490,12 +490,12 @@ console.log([...bereich(1, 5)]); // [1, 2, 3, 4, 5]
 // #endregion
 
 
-// #region Day24: Proxy – Erstelle einen Proxy für ein Objekt, der verhindert dass negative Zahlen gesetzt werden und Zugriffe auf nicht existierende Eigenschaften loggt
+// #region Aufgabe 24: Proxy – Erstelle einen Proxy für ein Objekt, der verhindert dass negative Zahlen gesetzt werden und Zugriffe auf nicht existierende Eigenschaften loggt
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day24: Lösung
+// #region Aufgabe 24: Lösung
 const handler = {
     set(ziel, eigenschaft, wert) {
         if (typeof wert === "number" && wert < 0) {
@@ -527,12 +527,12 @@ try {
 // #endregion
 
 
-// #region Day25: Currying – Implementiere eine curry()-Funktion, die jede beliebige Funktion in gecurryte Form umwandelt
+// #region Aufgabe 25: Currying – Implementiere eine curry()-Funktion, die jede beliebige Funktion in gecurryte Form umwandelt
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day25: Lösung
+// #region Aufgabe 25: Lösung
 function curry(fn) {
     return function gecurryt(...args) {
         if (args.length >= fn.length) {
@@ -557,12 +557,12 @@ console.log(addiere5und3(2));    // 10
 // #endregion
 
 
-// #region Day26: WeakMap & Privatheit – Simuliere private Klasseneigenschaften mit WeakMap
+// #region Aufgabe 26: WeakMap & Privatheit – Simuliere private Klasseneigenschaften mit WeakMap
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day26: Lösung
+// #region Aufgabe 26: Lösung
 const privateDaten = new WeakMap();
 
 class BankKonto {
@@ -605,12 +605,12 @@ console.log(konto.guthaben);   // undefined (privat!)
 // #endregion
 
 
-// #region Day27: Event-System – Implementiere eine eigene EventEmitter-Klasse (on, off, emit, once)
+// #region Aufgabe 27: Event-System – Implementiere eine eigene EventEmitter-Klasse (on, off, emit, once)
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day27: Lösung
+// #region Aufgabe 27: Lösung
 class EventEmitter {
     constructor() {
         this._events = {};
@@ -658,12 +658,12 @@ ee.emit("grüßen", "Lisa"); // nichts passiert
 // #endregion
 
 
-// #region Day28: Async-Iterator & for-await-of – Erstelle einen asynchronen Generator, der paginierende API-Daten Seite für Seite abruft
+// #region Aufgabe 28: Async-Iterator & for-await-of – Erstelle einen asynchronen Generator, der paginierende API-Daten Seite für Seite abruft
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day28: Lösung
+// #region Aufgabe 28: Lösung
 async function* seitenweiseNutzer(maxSeiten = 3) {
     for (let seite = 1; seite <= maxSeiten; seite++) {
         const response = await fetch(
@@ -685,12 +685,12 @@ async function* seitenweiseNutzer(maxSeiten = 3) {
 // #endregion
 
 
-// #region Day29: Pipe & Compose – Implementiere pipe() und compose() für Funktionskomposition und wende sie auf Datentransformationen an
+// #region Aufgabe 29: Pipe & Compose – Implementiere pipe() und compose() für Funktionskomposition und wende sie auf Datentransformationen an
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day29: Lösung
+// #region Aufgabe 29: Lösung
 // pipe: links nach rechts
 const pipe = (...fns) => x => fns.reduce((v, f) => f(v), x);
 
@@ -725,12 +725,12 @@ console.log(umgekehrt("  JAVASCRIPT  "));
 // #endregion
 
 
-// #region Day30: Observables (von Grund auf) – Implementiere eine einfache Observable-Klasse mit subscribe, map, filter und take – ähnlich wie RxJS
+// #region Aufgabe 30: Observables (von Grund auf) – Implementiere eine einfache Observable-Klasse mit subscribe, map, filter und take – ähnlich wie RxJS
 // hier Aufgabe lösen
 
 // #endregion
 
-// #region Day30: Lösung
+// #region Aufgabe 30: Lösung
 class Observable {
     constructor(subscribeFn) {
         this._subscribeFn = subscribeFn;
